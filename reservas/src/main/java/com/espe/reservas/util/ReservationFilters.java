@@ -5,6 +5,9 @@ import com.espe.reservas.model.ReservationEvent;
 import java.util.function.Consumer;
 import java.util.function.Predicate;
 
+/**
+ * Contiene las reglas funcionales para validar reservas
+ */
 public class ReservationFilters {
 
 	public static final Predicate<ReservationEvent> VALID_RESERVATION =
