@@ -9,6 +9,9 @@ import reactor.core.publisher.Flux;
 import java.time.Duration;
 import java.util.List;
 
+/**
+ * Endpoint reactivo para el procesamiento de reservas
+ */
 @RestController
 public class ReservationController {
 
