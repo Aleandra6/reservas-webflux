@@ -4,6 +4,9 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
+/**
+ * Modelo inmutable de un evento de reserva
+ */
 public final class ReservationEvent {
 
 	private final String id;
